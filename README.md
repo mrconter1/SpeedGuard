@@ -1,8 +1,10 @@
 ## SpeedGuard
 
+**Status:** this repository contains only a written specification, [PROMPT_SPEC.md](PROMPT_SPEC.md), for an Android app that warns when the car is driven more than 10% over the speed limit. No app code has been written yet; the spec is meant to be handed to an AI model to generate the code.
+
 ### Overview
 
-The "SpeedGuard" is an Android app designed to help passengers and drivers maintain safe driving speeds. The app checks the speed of the car and emits an annoying sound if the car is driven 10% over the speed limit. This is meant to encourage safe driving practices and ensure a more comfortable ride for passengers.
+The planned "SpeedGuard" is an Android app designed to help passengers and drivers maintain safe driving speeds. The app checks the speed of the car and emits an annoying sound if the car is driven 10% over the speed limit. This is meant to encourage safe driving practices and ensure a more comfortable ride for passengers.
 
 ### Goal
 
